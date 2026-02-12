@@ -1,3 +1,5 @@
+.env
+.env.local
 .streamlit/secrets.toml
 .streamlit/secrets*
 .streamlit/secrets_prod.toml

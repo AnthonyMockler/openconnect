@@ -1,0 +1,11 @@
+.git
+.gitignore
+docs/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.env
+.env.local
+.streamlit/secrets*
